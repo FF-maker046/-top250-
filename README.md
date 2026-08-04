@@ -52,7 +52,7 @@
 ```bashpython
 豆瓣爬虫.py
 ```
-爬取完成后自动生成 `doubantop250_movies.csv`。
+爬取完成后自动生成 doubantop250_movies.csv。
 
 ### 运行数据分析
 ```bash
